@@ -1,0 +1,12 @@
+/target
+/node_modules
+/yarn.lock
+/dist
+/package-lock.json
+/pnpm-lock.yaml
+target/
+.anchor/
+/test-ledger
+.DS_Store
+**/*.log
+.codex
